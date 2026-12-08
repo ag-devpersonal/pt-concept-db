@@ -1,0 +1,30 @@
+# The database and everything generated from it live in GitHub Releases, not in git
+*.db
+*.db-wal
+*.db-shm
+albums.csv
+songs.csv
+artists.csv
+unmatched.csv
+albums.html
+status.json
+*.log
+
+# Album covers are re-downloadable from the links stored in the database
+art/
+art-removed/
+bin/
+/*.jpg
+
+# Source song lists and downloads
+SpotifyFeatures.csv/
+*.zip
+*.crdownload
+top_10000_1950-now.csv
+top-10k-spotify-songs-2025-07.csv
+Fingerstyle_Guitar_Greatest_Hits.csv
+
+# Local tooling
+.claude/
+node_modules/
+*.gz
